@@ -2,7 +2,7 @@
 São questões simples para minha pessoa ter uma ser noção do meu progresso. 
 idade = int(input("Digite sua idade: "))
 
-atriz = [
+matriz = [
 [1, 2, 3, 4],
 [5, 6, 7, 8],
 [9, 10, 11, 12]
